@@ -44,7 +44,7 @@ path = "vulkano-util"
 # and run `cargo run --bin autogen` to update the generated files.
 # All versions of vk.xml can be found at:
 # https://github.com/KhronosGroup/Vulkan-Headers/commits/main/registry/vk.xml
-ash = { git = "https://github.com/amejia1/ash", rev = "7fbcba4656e00ae06f24f4343a2919a539a8da0c", features = ["provisional"] }
+ash = { git = "https://github.com/ash-rs/ash", rev = "80e5856982af6651d56337f9a10e46308145c2d2", features = ["provisional"] }
 bytemuck = "1.9"
 concurrent-slotmap = { git = "https://github.com/vulkano-rs/concurrent-slotmap", rev = "6c328e2857f8461c177046414962ee6c7784f61c" }
 crossbeam-queue = "0.3"
